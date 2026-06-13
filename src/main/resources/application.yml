@@ -9,7 +9,7 @@ spring:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/badminton_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
     username: root
-    password: doanhtuan70@
+    password: mona32006
 
   jpa:
     show-sql: true
@@ -46,11 +46,14 @@ app:
     storage: database
 
   cloudinary:
-    cloud-name: ${CLOUDINARY_CLOUD_NAME:dmnemnt07}
-    api-key: ${CLOUDINARY_API_KEY:991346234848735}
-    api-secret: ${CLOUDINARY_API_SECRET:8sCUfM9E-ioTT1cOG9PbZdklXA8}
+    cloud-name: ${CLOUDINARY_CLOUD_NAME:dxrmn3cz5}
+    api-key: ${CLOUDINARY_API_KEY:324574129414371}
+    api-secret: ${CLOUDINARY_API_SECRET:k5xhj2OqQgWTR5Ip0iz1k7pj-xE}
 
 logging:
   level:
-    com.badminton: DEBUG
-    org.springframework.security: INFO
+    root: INFO
+    com.badminton: INFO
+    org.springframework: WARN
+    org.hibernate: WARN
+

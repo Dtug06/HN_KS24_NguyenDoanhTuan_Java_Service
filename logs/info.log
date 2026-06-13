@@ -1,0 +1,8 @@
+2026-06-12 14:28:17 [restartedMain] INFO  com.badminton.BadmintonApplication - Starting BadmintonApplication using Java 21.0.7 with PID 27424 (C:\Users\ADMIN\Desktop\IT211-Project\build\classes\java\main started by ADMIN in C:\Users\ADMIN\Desktop\IT211-Project)
+2026-06-12 14:28:17 [restartedMain] INFO  com.badminton.BadmintonApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:28:19 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 14:28:19 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@47ce1d96
+2026-06-12 14:28:19 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 14:28:23 [restartedMain] INFO  com.badminton.BadmintonApplication - Started BadmintonApplication in 6.854 seconds (process running for 7.876)
+2026-06-12 14:28:50 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 14:28:50 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
